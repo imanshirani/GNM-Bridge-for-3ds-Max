@@ -1,6 +1,7 @@
 # GNM Head Generator for 3ds Max
 
 [![Donate ❤️](https://img.shields.io/badge/Donate-PayPal-00457C?style=flat-square&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=LAMNRY6DDWDC4)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub-Sponsors-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/imanshirani)
 ![3dsmax](https://img.shields.io/badge/Autodesk-3ds%20Max-0696D7?style=flat-square&logo=autodesk)
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PySide6](https://img.shields.io/badge/GUI-PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
@@ -14,6 +15,21 @@ A parametric 3D human head generator plugin for **3ds Max 2025 / 2026 / 2027**, 
 Generate, randomize, and animate realistic human head meshes directly in 3ds Max using identity sliders, expression controls, pose controls, and AI-powered lip sync — all in real time.
 
 **Version 0.0.4** adds local photo and video [Prediction](#gnm-prediction), Android [Face Live Link](#face-live-link-with-android), and [68 named OpenXR expression controls](#expression-tab). See [CHANGELOG.md](CHANGELOG.md) for the changes since 0.0.3.
+
+---
+
+## GNM 0.0.5 for Sponsors
+
+Version 0.0.5 brings **GNM Body V4** into the same 3ds Max plugin as Head V3. It adds live Body controls, fitting from an existing GNM head, linked facial expressions and animation, and a standing-height control in centimeters. See the [0.0.5 changelog](CHANGELOG.md#005--sponsor-edition).
+
+If these features would help with your work and you would like to support continued development, thank you for considering sponsorship. Your support helps me make time for testing, documentation, and future updates. [Visit my GitHub Sponsors page](https://github.com/sponsors/imanshirani).
+
+**Access setup is in progress.** The planned options are:
+
+- **$5 per month** through the **GNM 0.0.5 Access** tier. When the tier is available, accept GitHub's repository invitation and download the ZIP from the invited repository's Releases page.
+- **A one-time amount of your choice.** Once this option is available, use the custom amount on GitHub Sponsors. Repository access for a custom contribution is arranged manually after payment.
+
+Please wait until the access options are announced before contributing specifically to unlock this version. To install, extract the ZIP and open `launch.py` in 3ds Max via **Scripting → Run Script**.
 
 ---
 
@@ -42,6 +58,13 @@ Generate, randomize, and animate realistic human head meshes directly in 3ds Max
 ![Face Live Link with mapped Morpher channels and camera preview](etc/GNM-004-Face-Live-Link.png)
 
 ![GNM OpenXR expression controls](etc/GNM-004-OpenXR.png)
+
+### Body V4 preview in 0.0.5
+
+| Body V4 in the Wave pose | Body controls in 3ds Max |
+| --- | --- |
+| ![GNM Body V4 mesh rendered in the Wave pose](etc/GNM-005-Body-Render.png) | ![Body pose controls and 170 cm standing height](etc/GNM-005-Body-Controls.png) |
+
 
 ---
 

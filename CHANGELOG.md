@@ -2,6 +2,22 @@
 
 All notable changes to GNM Head Generator for 3ds Max are documented here.
 
+## [0.0.5] — Sponsor Edition
+
+### Added
+
+- GNM Body V4 alongside Head V3, with an editable full-body mesh and six real-time control tabs.
+- Fitting from an existing Head mesh with a smooth neck transition, adjustable standing height, and ground placement.
+- Linked Head presets, facial expressions, and timeline animation on the attached Body face. Bake the result to a native 3ds Max Point Cache.
+- Full Body, Head, and Left Hand framing, Edgeflow and Wireframe display, and A-Pose, T-Pose, Wave, and Stride presets.
+
+### Fixed
+
+- The fitted face keeps the source head's material and UVs while the body uses its own viewport display.
+- The Body panel uses the shared dark GNM theme.
+- Direct launch works from renamed plugin folders, including names with spaces.
+- Prediction recognizes common ARKit and MediaPipe Morpher channel names.
+
 ## [0.0.4] — 2026-12-19
 
 ### Added
