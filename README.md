@@ -24,12 +24,9 @@ Version 0.0.5 brings **GNM Body V4** into the same 3ds Max plugin as Head V3. It
 
 If these features would help with your work and you would like to support continued development, thank you for considering sponsorship. Your support helps me make time for testing, documentation, and future updates. [Visit my GitHub Sponsors page](https://github.com/sponsors/imanshirani).
 
-**Access setup is in progress.** The planned options are:
+To get GNM 0.0.5, choose the **GNM 0.0.5 Access** monthly tier or the one-time sponsorship tier for this release.
 
-- **$5 per month** through the **GNM 0.0.5 Access** tier. When the tier is available, accept GitHub's repository invitation and download the ZIP from the invited repository's Releases page.
-- **A one-time amount of your choice.** Once this option is available, use the custom amount on GitHub Sponsors. Repository access for a custom contribution is arranged manually after payment.
-
-Please wait until the access options are announced before contributing specifically to unlock this version. To install, extract the ZIP and open `launch.py` in 3ds Max via **Scripting → Run Script**.
+Once you have access to the sponsor repository, download the ZIP from its Releases page. To install, extract the ZIP and open `launch.py` in 3ds Max via **Scripting → Run Script**.
 
 ---
 
