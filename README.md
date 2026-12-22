@@ -1,5 +1,14 @@
 # GNM Head Generator for 3ds Max
 
+[![Donate ❤️](https://img.shields.io/badge/Donate-PayPal-00457C?style=flat-square&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=LAMNRY6DDWDC4)
+![3dsmax](https://img.shields.io/badge/Autodesk-3ds%20Max-0696D7?style=flat-square&logo=autodesk)
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
+![PySide6](https://img.shields.io/badge/GUI-PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-purple?style=flat-square)
+[![Public source v0.0.3](https://img.shields.io/badge/version-0.0.3-orange)](constants.py)
+
+[Public releases](https://github.com/imanshirani/GNM-Bridge-for-3ds-Max/releases) · [v0.0.2](https://github.com/imanshirani/GNM-Bridge-for-3ds-Max/releases/tag/GNM-Bridge-for-3ds-Max.0.0.2) · [v0.0.1](https://github.com/imanshirani/GNM-Bridge-for-3ds-Max/releases/tag/GNM-Bridge-for-3ds-Max)
+
 A parametric 3D human head generator plugin for **3ds Max 2025 / 2026 / 2027**, powered by [Google's GNM (Generative Neural Mesh)](https://github.com/google/GNM) model.
 
 Generate, randomize, and animate realistic human head meshes directly in 3ds Max using identity sliders, expression controls, pose controls, and AI-powered lip sync — all in real time.
@@ -11,6 +20,20 @@ Generate, randomize, and animate realistic human head meshes directly in 3ds Max
 ## Screenshots
 
 <!-- > *(Add screenshots here)* -->
+
+### Head Generator
+
+![Head mesh and GNM tools in the 3ds Max viewport](etc/ScreenshotA.png)
+
+| Shape | Expression |
+| --- | --- |
+| ![Head shape controls](etc/ScreenshotB.png) | ![Facial expression and pose controls](etc/ScreenshotC.png) |
+
+| Presets | Animation |
+| --- | --- |
+| ![Saved head presets](etc/ScreenshotD.png) | ![Animation and lip sync controls](etc/ScreenshotE.png) |
+
+### Prediction, Face Live Link, and OpenXR previews
 
 ![GNM 0.0.4 Shape tab in 3ds Max](etc/GNM-004-Main.png)
 
