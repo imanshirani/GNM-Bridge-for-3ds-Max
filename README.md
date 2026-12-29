@@ -7,6 +7,7 @@
 ![PySide6](https://img.shields.io/badge/GUI-PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=flat-square)
 [![Public source v0.0.3](https://img.shields.io/badge/version-0.0.3-orange)](constants.py)
+[![Downloads](https://img.shields.io/github/downloads/imanshirani/GNM-Bridge-for-3ds-Max/total?label=downloads&color=red)](https://github.com/imanshirani/GNM-Bridge-for-3ds-Max/releases/latest)
 
 [Public releases](https://github.com/imanshirani/GNM-Bridge-for-3ds-Max/releases) · [v0.0.2](https://github.com/imanshirani/GNM-Bridge-for-3ds-Max/releases/tag/GNM-Bridge-for-3ds-Max.0.0.2) · [v0.0.1](https://github.com/imanshirani/GNM-Bridge-for-3ds-Max/releases/tag/GNM-Bridge-for-3ds-Max)
 
